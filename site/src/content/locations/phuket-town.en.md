@@ -36,7 +36,7 @@ Shops and cafés cannot do a big clean while they are open. Our [office and shop
 
 ## In the rainy season, moss out front is a bigger deal than you think
 
-Phuket's eight months of rain make the pavement and the ground in front of shophouses grow slippery moss every year. For a shop with customers walking in and out all day, a slippery shopfront is a risk the owner cannot leave alone. [Sandwash flooring](/en/services/sandwash-polishing-phuket/) — a popular material on older town buildings — we scrub clean of moss and black stains at ฿100/sqm. For buildings with marble entrance lobbies, we offer [marble polishing](/en/services/marble-polishing-phuket/) at ฿250/sqm, bringing back the shine the floor had the day it was laid.
+Phuket's eight months of rain make the pavement and the ground in front of shophouses grow slippery moss every year. For a shop with customers walking in and out all day, a slippery shopfront is a risk the owner cannot leave alone. [Sandwash flooring](/en/services/sandwash-polishing-phuket/) — a popular material on older town buildings — we scrub clean of moss and black stains at ฿100/sqm. For buildings with marble entrance lobbies, we offer [marble polishing](/en/services/marble-polishing-phuket/) at ฿650/sqm, bringing back the shine the floor had the day it was laid.
 
 ## Shopfront glass and signage are the face of the business
 

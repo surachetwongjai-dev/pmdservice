@@ -11,7 +11,7 @@ coverage:
   - { label: 'Marble grinding', href: '/en/services/stone-grinding-phuket/' }
   - { label: 'Granite polishing', href: '/en/services/stone-grinding-phuket/' }
   - { label: 'Kitchen countertops', href: '/en/services/stone-grinding-phuket/' }
-  - { label: 'Marble floor shine ฿250/sqm', href: '/en/services/marble-polishing-phuket/' }
+  - { label: 'Marble floor shine ฿650/sqm', href: '/en/services/marble-polishing-phuket/' }
 heroImage: '/images/granite-countertop-after-grinding-phuket.webp'
 heroImageAlt: 'A stone kitchen countertop after grinding — smooth, clean and free of black stains, in Phuket'
 heroVideo: '/videos/stone-countertop-grinding-phuket.mp4'
@@ -47,8 +47,8 @@ clips:
 faq:
   - q: 'How much does marble or granite grinding cost in Phuket?'
     a: '฿350–500 per square metre, priced by the real area. Where a job falls in that range depends on the stone type and its condition, such as deep stains or heavy dullness. Send photos and the size on LINE and we will confirm a clear price before any work starts.'
-  - q: 'How is stone grinding different from your ฿250/sqm marble floor polishing?'
-    a: 'Marble floor polishing at ฿250/sqm suits floors whose surface is still sound but has dulled with use. Stone grinding takes the top layer of the stone off to remove embedded stains, black marks and deep dullness, so it suits stone in worse condition, including granite and kitchen countertops. Not sure which you need? Send a photo and we will advise.'
+  - q: 'How is stone grinding different from your ฿650/sqm marble floor polishing?'
+    a: 'Marble floor polishing at ฿650/sqm suits floors whose surface is still sound but has dulled with use. Stone grinding takes the top layer of the stone off to remove embedded stains, black marks and deep dullness, so it suits stone in worse condition, including granite and kitchen countertops. Not sure which you need? Send a photo and we will advise.'
   - q: 'My kitchen countertop has black stains around the sink. Can they be removed?'
     a: 'Most black stains and water marks sitting in the top layer of the stone around a sink come out with grinding — see the before-and-after photos and clips on this page. For stains that have soaked deep into the stone, or for cracks, we will tell you honestly from the photos how far it can be restored.'
   - q: 'Where in Phuket do you do stone grinding?'
@@ -72,7 +72,7 @@ Our **stone grinding service in Phuket** takes that top layer off with a grindin
 
 We grind **marble**, **granite**, stone floors and **kitchen countertops**, all at ฿350–500 per square metre. Where your job sits in that range depends on the stone type and how much restoring the surface needs. We assess it from the photos you send on LINE and confirm the per-sqm price before you book — no surprises on the day, and every job is covered by our ฿100,000 damage insurance.
 
-If your marble floor is simply dull from use and the surface is still sound, our [marble floor polishing at ฿250/sqm](/en/services/marble-polishing-phuket/) may be enough and costs less. For stone with embedded stains, black marks or deep dullness, grinding gives a much clearer result. Not sure which you need? Send us a photo and we will advise for free.
+If your marble floor is simply dull from use and the surface is still sound, our [marble floor polishing at ฿650/sqm](/en/services/marble-polishing-phuket/) may be enough. For stone with embedded stains, black marks or deep dullness, grinding gives a much clearer result. Not sure which you need? Send us a photo and we will advise for free.
 
 ## Ideal before a sale, a new tenancy, or for a kitchen in daily use
 

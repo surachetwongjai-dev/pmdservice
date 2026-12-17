@@ -34,7 +34,7 @@ The job we are called into projects here most often is therefore [post-renovatio
 
 ## From pool villas to shopfronts around Boat Avenue
 
-Set back from the beach, Bang Tao is also full of rental pool villas and holiday homes. Owners often book a clean before guests arrive, paired with [marble polishing](/en/services/marble-polishing-phuket/) at ฿250/sqm, because the luxury units here are floored in marble almost throughout, and a gleaming floor is the first thing guests notice when they open the door.
+Set back from the beach, Bang Tao is also full of rental pool villas and holiday homes. Owners often book a clean before guests arrive, paired with [marble polishing](/en/services/marble-polishing-phuket/) at ฿650/sqm, because the luxury units here are floored in marble almost throughout, and a gleaming floor is the first thing guests notice when they open the door.
 
 The other group that sets Bang Tao apart from neighbouring sub-districts is business owners. The Boat Avenue roundabout and the nearby community malls are the liveliest cluster of restaurants, cafes and small offices on the west coast. Many use our team for a deep clean in the early morning before opening — the kitchen floor, the shopfront glass and the customer seating area — because we can start from 08:00 every day, including weekends. And homes with permanent residents can book an hourly maid at ฿400/hr, with a full kit of equipment, so there is nothing to prepare.
 

@@ -15,13 +15,13 @@ included:
   - 'Squeegee building glass and entrance doors'
   - 'Keep common bathrooms ready for use through the day'
   - 'Hose down entrance floors and the area in front of the building'
-  - 'Polish the marble lobby floor (available at ฿250/sqm)'
+  - 'Polish the marble lobby floor (available at ฿650/sqm)'
   - 'Schedule rounds together with the hotel head housekeeper'
   - 'Quotation and monthly invoicing in the company name'
 priceRows:
   - { label: 'Extra maid team by the hour', price: '฿400/hr', note: 'Excl. tax' }
   - { label: 'Monthly contract / whole season', price: 'Ask for a quote', note: 'Staff numbers and round schedule stated in the quotation' }
-  - { label: 'Marble lobby floor polishing', price: '฿250/sqm', note: 'Scheduled outside busy guest hours' }
+  - { label: 'Marble lobby floor polishing', price: '฿650/sqm', note: 'Scheduled outside busy guest hours' }
 steps:
   - { title: 'Book an on-site meeting', desc: 'The B2B team visits to see the space and discuss scope and timing with the head housekeeper or procurement.' }
   - { title: 'Receive the company quotation', desc: 'The document states staff numbers, the round schedule, the scope and all terms in full for approval.' }
@@ -53,7 +53,7 @@ Hotels in Phuket know well that in the high season the permanent housekeeping te
 
 ## Common areas are a guest's first impression
 
-The lobby, the large glass doors, the stair rails and the corridor floors are the first thing guests see before reaching their room, and the backdrop of the photos guests take most. This work needs both a frequency and a technique different from cleaning rooms. Our team looks after the building glass within reach using professional squeegee equipment, wipes lobby furniture, keeps common bathrooms in order through the day, and hoses down the entrance floor so it is ready for guests throughout opening hours. For hotels with marble floors that have started to dull under thousands of shoes and luggage wheels a month, we offer [marble floor polishing](/en/services/marble-polishing-phuket/) at ฿250/sqm to bring the shine back to the lobby, scheduled during quieter periods so it never affects the guest-facing image.
+The lobby, the large glass doors, the stair rails and the corridor floors are the first thing guests see before reaching their room, and the backdrop of the photos guests take most. This work needs both a frequency and a technique different from cleaning rooms. Our team looks after the building glass within reach using professional squeegee equipment, wipes lobby furniture, keeps common bathrooms in order through the day, and hoses down the entrance floor so it is ready for guests throughout opening hours. For hotels with marble floors that have started to dull under thousands of shoes and luggage wheels a month, we offer [marble floor polishing](/en/services/marble-polishing-phuket/) at ฿650/sqm to bring the shine back to the lobby, scheduled during quieter periods so it never affects the guest-facing image.
 
 ## Monthly contracts, full documentation, working in the company name
 

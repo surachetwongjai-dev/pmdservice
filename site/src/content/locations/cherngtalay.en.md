@@ -23,7 +23,7 @@ faq:
   - q: 'The Laguna-zone projects require an ID exchange to enter — can the team get in?'
     a: 'They can enter under each project''s rules. Just give us the project name when you book, and we send the staff list to the juristic office or security ahead of time. Every staff member carries an ID card and has been police background-checked.'
   - q: 'How are marble polishing inside the villa and sandwash around the pool priced?'
-    a: 'Marble polishing is ฿250/sqm and sandwash polishing is ฿100/sqm. Send photos of the site with the approximate area on LINE so we can assess and confirm the price before starting.'
+    a: 'Marble polishing is ฿650/sqm and sandwash polishing is ฿100/sqm. Send photos of the site with the approximate area on LINE so we can assess and confirm the price before starting.'
 ---
 
 ## Cherng Talay — the densest pool-villa sub-district in Phuket
@@ -36,7 +36,7 @@ Phuket Maid Service answers this with a system different from hiring individual 
 
 Number one is [pool villa cleaning](/en/services/pool-villa-cleaning-phuket/), both one-off before guests arrive and on a regular round for rental villas. Next is the hourly maid at ฿400 per hour, with a full set of equipment and products included, for homes with permanent residents.
 
-The specialised work booked here more than anywhere else is floor care, because many Laguna-zone villas are floored in marble throughout. We provide [marble polishing](/en/services/marble-polishing-phuket/) to bring the shine back at ฿250/sqm, plus sandwash polishing on the deck around the pool at ฿100/sqm — the spot where algae and water marks build up fastest under year-round sun and pool spray. Regular deck care also reduces slipperiness, a frequent complaint from villa guests.
+The specialised work booked here more than anywhere else is floor care, because many Laguna-zone villas are floored in marble throughout. We provide [marble polishing](/en/services/marble-polishing-phuket/) to bring the shine back at ฿650/sqm, plus sandwash polishing on the deck around the pool at ฿100/sqm — the spot where algae and water marks build up fastest under year-round sun and pool spray. Regular deck care also reduces slipperiness, a frequent complaint from villa guests.
 
 ## Easy access, because our office is on the same side of the island
 

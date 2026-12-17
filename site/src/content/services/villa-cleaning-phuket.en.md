@@ -53,7 +53,7 @@ A three to five-bedroom villa has many times the space and detail of an ordinary
 
 ## Valuable decor — trust needs evidence behind it
 
-Many villa owners invest in imported furniture, artwork and decor that is hard to put a number on. The first question before letting anyone into the house is therefore not about price, but about the safety of their property. We answer with standards you can actually verify: every maid is trained and police background-checked before starting, every job is covered by ฿100,000 damage insurance, and the team is trained to choose products by surface, never using abrasives on solid wood, natural stone or metal finishes. For villas with marble floors that have started to dull and scratch from use, we offer [marble floor polishing](/en/services/marble-polishing-phuket/) at ฿250/sqm, which can be added into the same visit.
+Many villa owners invest in imported furniture, artwork and decor that is hard to put a number on. The first question before letting anyone into the house is therefore not about price, but about the safety of their property. We answer with standards you can actually verify: every maid is trained and police background-checked before starting, every job is covered by ฿100,000 damage insurance, and the team is trained to choose products by surface, never using abrasives on solid wood, natural stone or metal finishes. For villas with marble floors that have started to dull and scratch from use, we offer [marble floor polishing](/en/services/marble-polishing-phuket/) at ฿650/sqm, which can be added into the same visit.
 
 ## Owners living abroad can leave the whole house in our care
 

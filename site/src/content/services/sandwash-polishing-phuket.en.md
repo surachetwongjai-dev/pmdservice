@@ -21,7 +21,7 @@ included:
 priceRows:
   - { label: 'Sandwash cleaning + wax coating', price: '฿100/sqm', note: 'Poolsides, car parks, walkways, terraces' }
   - { label: 'Villa / project / juristic-person package', price: 'Ask for a quote', note: 'Large areas or regular rounds, special package rate' }
-  - { label: 'Indoor marble floor polishing', price: '฿250/sqm', note: 'See the marble floor polishing page' }
+  - { label: 'Indoor marble floor polishing', price: '฿650/sqm', note: 'See the marble floor polishing page' }
 steps:
   - { title: 'Send the area size with photos', desc: 'Photograph the sandwash floor where there is moss or grime, with a rough area size, and send it on LINE.' }
   - { title: 'Measure the real area, agree the price', desc: 'The team measures on-site in square metres, multiplies by ฿100/sqm, and agrees it clearly before starting.' }
@@ -38,7 +38,7 @@ faq:
   - q: 'Does waxing make the floor more slippery?'
     a: 'No. The wax we use is a thin coating type for exterior floors, and the rough texture of the sandwash surface stays. Its purpose is to block embedded grime and stop water pooling and soaking in slowly, so the floor dries faster after rain — which in turn reduces the chance of moss forming.'
   - q: 'Can indoor marble floors use this service?'
-    a: 'No, because it''s a different type of work. Indoor marble, granite and tile need a polishing machine and specialist compound, priced at ฿250/sqm — see the details on our marble floor polishing page. This page takes exterior floors only.'
+    a: 'No, because it''s a different type of work. Indoor marble, granite and tile need a polishing machine and specialist compound, priced at ฿650/sqm — see the details on our marble floor polishing page. This page takes exterior floors only.'
 related: ['marble-polishing-phuket', 'deep-cleaning-phuket', 'office-cleaning-phuket']
 areaLinks:
   - { label: 'Sandwash cleaning in Cherng Talay', href: '/en/locations/cherngtalay/' }
@@ -61,6 +61,6 @@ Transparent pricing: **฿100/sqm including both the washing and the wax**. The 
 
 ## Exterior floors only — how it differs from indoor marble polishing
 
-Many customers confuse the two services. An easy way to remember: sandwash work is "wash and coat" for exterior floors exposed to sun and rain, using water pressure and wax as the main tools. Indoor marble, granite and tile is "strip and polish" work, using a polishing machine and compound — a completely different set of gear — priced at ฿250/sqm; read the details on the [marble floor polishing](/en/services/marble-polishing-phuket/) page. Homes or hotels that need both can have a team come for both in one visit, saving on both scheduling and cost.
+Many customers confuse the two services. An easy way to remember: sandwash work is "wash and coat" for exterior floors exposed to sun and rain, using water pressure and wax as the main tools. Indoor marble, granite and tile is "strip and polish" work, using a polishing machine and compound — a completely different set of gear — priced at ฿650/sqm; read the details on the [marble floor polishing](/en/services/marble-polishing-phuket/) page. Homes or hotels that need both can have a team come for both in one visit, saving on both scheduling and cost.
 
 We take work all over Phuket, especially villa zones like Cherng Talay, Bang Tao and Mai Khao, where a sandwash floor around the pool is standard in nearly every home. Every job is covered by ฿100,000 damage insurance, and if you''d like the house itself cared for at the same time, pair it with [Big Cleaning](/en/services/deep-cleaning-phuket/) on the same day. Open daily 08:00–18:00, call +66 61 965 6292.

@@ -1,10 +1,10 @@
 ---
-title: 'Marble & Tile Polishing in Phuket — Like-new Shine, ฿250/sqm'
-metaTitle: 'Marble Polishing Phuket ฿250/sqm, Free Trial | Phuket Maid Service'
-metaDescription: 'Marble floor polishing in Phuket ฿250/sqm, tile shine restoration, sandwash & wax ฿100/sqm. Free trial patch before you decide. Homes, pool villas, hotels and offices across Phuket. Call +66 61 965 6292.'
+title: 'Marble & Tile Polishing in Phuket — Like-new Shine, ฿650/sqm'
+metaTitle: 'Marble Polishing Phuket ฿650/sqm, Free Trial | Phuket Maid Service'
+metaDescription: 'Marble floor polishing in Phuket ฿650/sqm, tile shine restoration, sandwash & wax ฿100/sqm. Free trial patch before you decide. Homes, pool villas, hotels and offices across Phuket. Call +66 61 965 6292.'
 keywords: 'marble polishing phuket, floor polishing phuket, tile polishing phuket, sandwash wax phuket, pool villa floor polishing phuket'
 offer:
-  price: 250
+  price: 650
   unit: sqm
 coverage:
   - { label: 'Marble polishing', href: '/en/services/marble-polishing-phuket/' }
@@ -16,10 +16,10 @@ heroImage: '/images/marble-floor-polishing-phuket.webp'
 heroImageAlt: 'Marble floor polishing in Phuket with a professional buffing machine in an office'
 heroVideo: '/videos/floor-scrubbing-machine-phuket.mp4'
 heroPoster: '/videos/floor-scrubbing-machine-phuket-poster.webp'
-priceHighlight: '฿250'
+priceHighlight: '฿650'
 priceUnit: '/ sqm'
 priceNote: 'Marble polishing — sandwash / wax ฿100/sqm | free trial patch before you decide'
-intro: 'Bring your marble floors in Phuket back to a like-new shine, with clear pricing at ฿250/sqm and sandwash & wax coating from just ฿100/sqm. Phuket Maid Service comes with professional machines for homes, pool villas, hotels, resorts and offices across Phuket. Not sure of the result? Let us polish a trial patch on your real floor before you decide.'
+intro: 'Bring your marble floors in Phuket back to a like-new shine, with clear pricing at ฿650/sqm and sandwash & wax coating from just ฿100/sqm. Phuket Maid Service comes with professional machines for homes, pool villas, hotels, resorts and offices across Phuket. Not sure of the result? Let us polish a trial patch on your real floor before you decide.'
 included:
   - 'Survey the floor condition and measure the real area before quoting'
   - 'Strip the surface with a machine and grit-graded pads'
@@ -28,7 +28,7 @@ included:
   - 'Detail edges, corners and grout lines'
   - 'Clean the whole area after the job'
 priceRows:
-  - { label: 'Marble floor polishing', price: '฿250/sqm', note: 'Priced by real area' }
+  - { label: 'Marble floor polishing', price: '฿650/sqm', note: 'Priced by real area' }
   - { label: 'Sandwash / wax coating', price: '฿100/sqm', note: 'For poolside, walkways, car parks' }
   - { label: 'Tile shine / other stone floors', price: 'Ask for a quote', note: 'Assessed by floor type and condition' }
 steps:
@@ -41,7 +41,7 @@ gallery:
   - { src: '/images/office-building-cleaning-phuket.webp', alt: 'Pressure-washing a sandwash floor at a building entrance in Phuket', caption: 'Pressure-washing sandwash areas' }
 faq:
   - q: 'How is marble polishing in Phuket priced?'
-    a: 'By real area in square metres: marble polishing ฿250/sqm and sandwash or wax ฿100/sqm. Large areas or regular contracts for hotels and juristic persons get special package rates — send the area for a free estimate.'
+    a: 'By real area in square metres: marble polishing ฿650/sqm and sandwash or wax ฿100/sqm. Large areas or regular contracts for hotels and juristic persons get special package rates — send the area for a free estimate.'
   - q: 'I am not sure the floor will really shine — what can I do?'
     a: 'We offer a real trial patch on a small area so you can see the result before committing to the whole job, especially for large spaces like a hotel lobby or full pool villa. See the difference clearly, then settle the price.'
   - q: 'My marble has hairline scratches and looks dull — will polishing fix it?'
@@ -61,7 +61,7 @@ serviceType: 'Marble and tile floor polishing'
 
 A marble floor is the face of a property, but in Phuket's seaside climate — sand tracked in on shoes, humidity and salt air — the surface dulls, hairline scratches appear, and water marks form faster than elsewhere. This is especially true for pool villas, where guests walk in wet from the pool and the poolside and living room can visibly fade within a few months. **Marble polishing** with the right machine and compound restores the shine without re-laying the floor, which costs many times more.
 
-Phuket Maid Service offers **marble polishing in Phuket** and **tile shine restoration** at clearly published prices: marble ฿250/sqm, sandwash and wax work ฿100/sqm. No fear of the price ballooning on the day — we measure the area and agree the price before we start, every time.
+Phuket Maid Service offers **marble polishing in Phuket** and **tile shine restoration** at clearly published prices: marble ฿650/sqm, sandwash and wax work ฿100/sqm. No fear of the price ballooning on the day — we measure the area and agree the price before we start, every time.
 
 ## A free trial patch — the policy B2B clients love most
 
