@@ -36,6 +36,10 @@ const services = defineCollection({
     gallery: z
       .array(z.object({ src: z.string(), alt: z.string(), caption: z.string().optional() }))
       .default([]),
+    // คลิปงานจริง (แนวตั้ง 9:16) — แสดงเป็น section แยก กดเล่นเอง ไม่โหลดล่วงหน้า
+    clips: z
+      .array(z.object({ src: z.string(), poster: z.string(), caption: z.string() }))
+      .default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]), // ใส่ FAQPage schema
     related: z.array(z.string()).default([]), // slug ของบริการที่เกี่ยวข้อง
     areaLinks: z
@@ -43,7 +47,7 @@ const services = defineCollection({
       .default([]), // ลิงก์ไปหน้า location ที่เกี่ยวข้อง (BRIEF ข้อ 7)
     serviceType: z.string(), // ใช้ใน Service schema (schema.org)
     // ราคาแบบมีโครงสร้างสำหรับ Google Ads/rich result (Offer / UnitPriceSpecification)
-    offer: z.object({ price: z.number(), unit: z.enum(['hour', 'sqm', 'from']) }).optional(),
+    offer: z.object({ price: z.number(), maxPrice: z.number().optional(), unit: z.enum(['hour', 'sqm', 'from']) }).optional(),
     // แถบ "ครอบคลุมคำค้น" ใต้ hero — คำที่ลูกค้าค้นหา + ลิงก์บริการย่อย (ช่วย Ad relevance/message match)
     coverage: z.array(z.object({ label: z.string(), href: z.string() })).default([]),
     draft: z.boolean().default(false),

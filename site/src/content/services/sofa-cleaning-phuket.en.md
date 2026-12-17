@@ -46,6 +46,15 @@ gallery:
   - { src: '/images/dining-chair-upholstery-cleaning-phuket.webp', alt: 'Cleaning dining chair upholstery to remove stains and mites in Phuket', caption: 'A full set of dining chairs' }
   - { src: '/images/karcher-extraction-machine-phuket.webp', alt: 'A professional Kärcher extraction machine for sofa cleaning in Phuket', caption: 'German-standard extraction machine' }
   - { src: '/images/mattress-drying-airbnb-phuket.webp', alt: 'Mattress cleaning and speed-drying in a Phuket Airbnb', caption: 'Speed-dried, ready the same day' }
+  - { src: '/images/dirty-water-after-upholstery-cleaning-phuket.webp', alt: 'Murky waste water in the extraction machine tank after fabric cleaning in Phuket', caption: 'The waste water shows what really came out' }
+  - { src: '/images/mattress-extraction-cleaning-phuket.webp', alt: 'Cleaning a mattress with an extraction head at home in Phuket', caption: 'Cleaned and extracted line by line' }
+  - { src: '/images/curtain-extraction-cleaning-phuket.webp', alt: 'Cleaning blackout curtains with an extraction head while they hang in Phuket', caption: 'Blackout curtains cleaned while hanging' }
+  - { src: '/images/tall-curtain-cleaning-pool-villa-phuket.webp', alt: 'A cleaner on a ladder cleaning tall curtains in a Phuket pool villa', caption: 'Tall pool-villa curtains cleaned in place' }
+clips:
+  - { src: '/videos/sofa-scrub-extraction-phuket.mp4', poster: '/videos/sofa-scrub-extraction-phuket-poster.webp', caption: 'Scrubbing and extracting a sofa' }
+  - { src: '/videos/sofa-steam-sanitize-phuket.mp4', poster: '/videos/sofa-steam-sanitize-phuket-poster.webp', caption: 'Steam-sanitising a sofa' }
+  - { src: '/videos/mattress-vacuum-dust-mite-phuket.mp4', poster: '/videos/mattress-vacuum-dust-mite-phuket-poster.webp', caption: 'Vacuuming dust mites from a mattress' }
+  - { src: '/videos/tall-curtain-steam-cleaning-phuket.mp4', poster: '/videos/tall-curtain-steam-cleaning-phuket-poster.webp', caption: 'Tall curtains cleaned in place' }
 faq:
   - q: 'How is steam sanitising different from ordinary cleaning?'
     a: 'Ordinary cleaning only uses solution and scrubbing, but our system injects hot steam deep into the fabric. The heat kills bacteria, mould and the dust mites that trigger allergies, and the extraction machine then pulls the dirt out with the water — you can see it in the waste water afterwards.'

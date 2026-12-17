@@ -11,6 +11,7 @@ coverage:
   - { label: 'ขัดเงากระเบื้อง', href: '/services/marble-polishing-phuket/' }
   - { label: 'ขัดทรายล้าง / ลงแว็กซ์', href: '/services/sandwash-polishing-phuket/' }
   - { label: 'ขัดพื้นพูลวิลล่า', href: '/services/pool-villa-cleaning-phuket/' }
+  - { label: 'ขัดหินแกรนิต / เคาน์เตอร์ครัว', href: '/services/stone-grinding-phuket/' }
 heroImage: '/images/marble-floor-polishing-phuket.webp'
 heroImageAlt: 'ขัดพื้นหินอ่อนภูเก็ตด้วยเครื่องขัดเงาแบบมืออาชีพในอาคารสำนักงาน'
 heroVideo: '/videos/floor-scrubbing-machine-phuket.mp4'
@@ -47,7 +48,7 @@ faq:
     a: 'รอยขนแมว รอยด้านจากการใช้งาน และคราบน้ำส่วนใหญ่ขัดออกได้ด้วยการขัดลอกหน้าและขัดเงาไล่เบอร์ ส่วนรอยแตกลึกหรือหินที่สึกมากทีมงานจะแจ้งตามจริงหลังดูหน้างานว่าฟื้นได้ระดับไหน'
   - q: 'รับขัดพื้นพูลวิลล่าและโรงแรมไหม ทำงานนอกเวลาได้หรือเปล่า?'
     a: 'รับครับ ลูกค้ากลุ่มหลักของเราคือพูลวิลล่า โรงแรม รีสอร์ท และอาคารสำนักงานในภูเก็ต ทีมงานจัดรอบเข้าทำงานตามช่วงที่ห้องว่างหรือนอกเวลาทำการได้ เพื่อไม่กระทบแขกและผู้ใช้อาคาร'
-related: ['deep-cleaning-phuket', 'maid-hourly-phuket']
+related: ['stone-grinding-phuket', 'deep-cleaning-phuket', 'maid-hourly-phuket']
 areaLinks:
   - { label: 'ขัดพื้นเชิงทะเล', href: '/locations/cherngtalay/' }
   - { label: 'ขัดพื้นบางเทา', href: '/locations/bangtao/' }

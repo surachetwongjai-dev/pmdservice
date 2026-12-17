@@ -36,7 +36,7 @@ export function faqSchema(faq: { q: string; a: string }[]) {
 }
 
 /** ราคาแบบมีโครงสร้างสำหรับ Google (Offer / UnitPriceSpecification) */
-export type Offer = { price: number; unit: 'hour' | 'sqm' | 'from' };
+export type Offer = { price: number; maxPrice?: number; unit: 'hour' | 'sqm' | 'from' };
 
 function buildOffer(offer: Offer) {
   const base = {
@@ -56,6 +56,8 @@ function buildOffer(offer: Offer) {
     priceSpecification: {
       '@type': 'UnitPriceSpecification',
       price: String(offer.price),
+      // ช่วงราคา (เช่น ขัดหิน 350–500 บ./ตร.ม.) — price = ราคาต่ำสุด
+      ...(offer.maxPrice ? { minPrice: String(offer.price), maxPrice: String(offer.maxPrice) } : {}),
       priceCurrency: 'THB',
       unitCode: offer.unit === 'hour' ? 'HUR' : 'MTK',
       unitText: offer.unit === 'hour' ? 'ชั่วโมง' : 'ตารางเมตร',

@@ -36,6 +36,12 @@ gallery:
   - { src: '/images/mattress-drying-airbnb-phuket.webp', alt: 'An air blower speed-drying a mattress after dust-mite cleaning in Phuket', caption: 'Speed-dried right after cleaning — sleep on it that night' }
   - { src: '/images/karcher-professional-equipment-phuket.webp', alt: 'Professional-standard mattress cleaning equipment the Phuket team actually uses', caption: 'Dedicated equipment, not just a vacuum' }
   - { src: '/images/sofa-steam-cleaning-phuket.webp', alt: 'Cleaning a sofa after the mattress in the same Phuket home', caption: 'Add sofa cleaning in the same visit — cheaper' }
+  - { src: '/images/mattress-dust-mite-vacuum-phuket.webp', alt: 'The team vacuuming dust mites off a mattress before cleaning in a Phuket bedroom', caption: 'Dust mites vacuumed off before cleaning' }
+  - { src: '/images/mattress-extraction-cleaning-phuket.webp', alt: 'Cleaning a mattress with an extraction head at home in Phuket', caption: 'Cleaned and extracted line by line' }
+  - { src: '/images/dirty-water-after-upholstery-cleaning-phuket.webp', alt: 'Murky waste water in the extraction machine tank after fabric cleaning in Phuket', caption: 'The waste water shows what really came out' }
+clips:
+  - { src: '/videos/mattress-vacuum-dust-mite-phuket.mp4', poster: '/videos/mattress-vacuum-dust-mite-phuket-poster.webp', caption: 'Vacuuming dust mites from a mattress' }
+  - { src: '/videos/sofa-steam-sanitize-phuket.mp4', poster: '/videos/sofa-steam-sanitize-phuket-poster.webp', caption: 'Steam-sanitising a sofa' }
 faq:
   - q: 'I already sun-dry or vacuum the mattress myself — do I still need it cleaned?'
     a: 'Sun-drying and vacuuming only help the surface, but dust mites live deep in the inner layer, and the real allergy trigger is the mite waste built up inside — which takes extraction cleaning to draw out. If people at home wake up sneezing or with a blocked nose every morning, that''s the sign it''s time.'

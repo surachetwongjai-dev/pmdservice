@@ -3,8 +3,10 @@ title: 'Curtain Cleaning in Phuket — On-site, No Removal, Dust & Mould Spots'
 metaTitle: 'Curtain Cleaning Phuket, No Removal, At Home | Phuket Maid Service'
 metaDescription: 'On-site curtain cleaning in Phuket with no need to take curtains down — no shrinkage or rail damage. Removes dust and mould spots from air-con and humidity. Free estimate. Call +66 61 965 6292.'
 keywords: 'curtain cleaning phuket, drape cleaning phuket, on-site curtain cleaning phuket, curtain cleaning no removal phuket, curtain mould removal phuket, sheer curtain cleaning phuket'
-heroImage: '/images/living-room-deep-cleaning-phuket.webp'
-heroImageAlt: 'A team cleaning a Phuket living room including the curtains'
+heroImage: '/images/tall-curtain-cleaning-pool-villa-phuket.webp'
+heroImageAlt: 'A cleaner on a ladder cleaning tall curtains in place, without taking them down, in a Phuket pool villa'
+heroVideo: '/videos/tall-curtain-steam-cleaning-phuket.mp4'
+heroPoster: '/videos/tall-curtain-steam-cleaning-phuket-poster.webp'
 priceHighlight: 'From ฿1,200'
 priceUnit: '/ visit'
 priceNote: '฿450 per curtain, minimum 3 — photograph the curtains and send on LINE to know the price before you book'
@@ -30,9 +32,16 @@ washSteps:
   - { title: 'Steam sanitise', desc: 'Inject hot steam to kill germs, bacteria and mould spots deep in the fabric.' }
   - { title: 'Blow-dry damp', desc: 'Hot-air blow-dry until damp-dry, ready to use again quickly.' }
 gallery:
-  - { src: '/images/living-room-deep-cleaning-phuket.webp', alt: 'A Phuket living room where the team cleans everything including the curtains', caption: 'Curtains handled alongside the room clean in one visit' }
+  - { src: '/images/tall-curtain-cleaning-pool-villa-phuket.webp', alt: 'A cleaner on a ladder cleaning tall curtains in a Phuket pool villa', caption: 'Tall pool-villa curtains cleaned in place' }
+  - { src: '/images/curtain-ladder-cleaning-phuket.webp', alt: 'The team on a ladder cleaning curtains from the top rail without taking them down in Phuket', caption: 'Cleaned from the top rail — no removal' }
+  - { src: '/images/curtain-extraction-cleaning-phuket.webp', alt: 'Cleaning blackout curtains with an extraction head while they hang in Phuket', caption: 'Blackout curtains cleaned while hanging' }
+  - { src: '/images/sheer-curtain-cleaning-phuket.webp', alt: 'Cleaning sheer curtains with an extraction machine in a Phuket home', caption: 'Sheer curtains cleaned on site too' }
+  - { src: '/images/dirty-water-after-upholstery-cleaning-phuket.webp', alt: 'Murky waste water in the extraction machine tank after fabric cleaning in Phuket', caption: 'The waste water shows what really came out' }
   - { src: '/images/karcher-professional-equipment-phuket.webp', alt: 'Professional equipment used for on-site curtain cleaning in Phuket', caption: 'Dedicated fabric equipment, set to the curtain type' }
-  - { src: '/images/condo-deep-cleaning-phuket.webp', alt: 'A maid wiping dust at curtain-rail height in a Phuket condo', caption: 'Dust cleared up to the pelmet and the top rail' }
+clips:
+  - { src: '/videos/curtain-extraction-machine-phuket.mp4', poster: '/videos/curtain-extraction-machine-phuket-poster.webp', caption: 'Extracting blackout curtains' }
+  - { src: '/videos/sheer-curtain-extraction-phuket.mp4', poster: '/videos/sheer-curtain-extraction-phuket-poster.webp', caption: 'Sheer curtains cleaned while hanging' }
+  - { src: '/videos/curtain-steam-wand-phuket.mp4', poster: '/videos/curtain-steam-wand-phuket-poster.webp', caption: 'Steam-sanitising curtains' }
 faq:
   - q: 'Cleaned without removal — is it as clean as sending it to a shop?'
     a: 'It handles built-up dust, smells, germs and mould spots on the curtain without the risks that come with sending it out — fabric shrinking until the hem lifts, colours fading from being washed together, and rails damaged during removal and refitting. Very heavily soiled curtains are assessed from the photo and we tell you honestly what result to expect.'

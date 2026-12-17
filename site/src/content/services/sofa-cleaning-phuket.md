@@ -46,6 +46,15 @@ gallery:
   - { src: '/images/dining-chair-upholstery-cleaning-phuket.webp', alt: 'ซักเบาะเก้าอี้ทานอาหารกำจัดคราบและไรฝุ่นภูเก็ต', caption: 'เก้าอี้ทานอาหารครบชุด' }
   - { src: '/images/karcher-extraction-machine-phuket.webp', alt: 'เครื่องดูดสกัดคราบ Kärcher มืออาชีพสำหรับซักโซฟาภูเก็ต', caption: 'เครื่องดูดสกัดคราบมาตรฐานเยอรมัน' }
   - { src: '/images/mattress-drying-airbnb-phuket.webp', alt: 'ซักที่นอนพร้อมเป่าเร่งแห้งในห้องพัก Airbnb ภูเก็ต', caption: 'เป่าเร่งแห้ง พร้อมใช้ในวันเดียว' }
+  - { src: '/images/dirty-water-after-upholstery-cleaning-phuket.webp', alt: 'น้ำทิ้งสีขุ่นในถังเครื่องดูดสกัดคราบหลังซักผ้าที่ภูเก็ต', caption: 'น้ำทิ้งหลังซัก เห็นสิ่งสกปรกที่ดูดออกมาจริง' }
+  - { src: '/images/mattress-extraction-cleaning-phuket.webp', alt: 'ซักที่นอนด้วยหัวดูดสกัดคราบถึงบ้านที่ภูเก็ต', caption: 'ซักและดูดสกัดคราบทีละแนว' }
+  - { src: '/images/curtain-extraction-cleaning-phuket.webp', alt: 'ซักผ้าม่านทึบด้วยหัวดูดสกัดคราบขณะแขวนอยู่ที่ภูเก็ต', caption: 'ม่านทึบซักขณะแขวนอยู่' }
+  - { src: '/images/tall-curtain-cleaning-pool-villa-phuket.webp', alt: 'แม่บ้านขึ้นบันไดซักผ้าม่านบานสูงในพูลวิลล่าภูเก็ต', caption: 'ม่านบานสูงในพูลวิลล่า ซักถึงที่' }
+clips:
+  - { src: '/videos/sofa-scrub-extraction-phuket.mp4', poster: '/videos/sofa-scrub-extraction-phuket-poster.webp', caption: 'ขัดและดูดสกัดคราบโซฟา' }
+  - { src: '/videos/sofa-steam-sanitize-phuket.mp4', poster: '/videos/sofa-steam-sanitize-phuket-poster.webp', caption: 'อัดไอน้ำฆ่าเชื้อโซฟา' }
+  - { src: '/videos/mattress-vacuum-dust-mite-phuket.mp4', poster: '/videos/mattress-vacuum-dust-mite-phuket-poster.webp', caption: 'ดูดไรฝุ่นที่นอน' }
+  - { src: '/videos/tall-curtain-steam-cleaning-phuket.mp4', poster: '/videos/tall-curtain-steam-cleaning-phuket-poster.webp', caption: 'ซักม่านบานสูงถึงที่' }
 faq:
   - q: 'ระบบไอน้ำฆ่าเชื้อต่างจากการซักทั่วไปอย่างไร?'
     a: 'การซักทั่วไปใช้แค่น้ำยาและการขัด แต่ระบบของเราอัดไอน้ำร้อนลงลึกถึงใยผ้า ความร้อนช่วยฆ่าเชื้อแบคทีเรีย เชื้อรา และไรฝุ่นที่เป็นต้นเหตุภูมิแพ้ จากนั้นเครื่องดูดสกัดคราบจะดึงสิ่งสกปรกออกมาพร้อมน้ำ เห็นได้ชัดจากสีน้ำทิ้งหลังซัก'

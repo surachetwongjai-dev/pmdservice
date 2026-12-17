@@ -11,6 +11,7 @@ coverage:
   - { label: 'Tile shine restoration', href: '/en/services/marble-polishing-phuket/' }
   - { label: 'Sandwash / wax', href: '/en/services/sandwash-polishing-phuket/' }
   - { label: 'Pool villa floors', href: '/en/services/pool-villa-cleaning-phuket/' }
+  - { label: 'Granite / countertop grinding', href: '/en/services/stone-grinding-phuket/' }
 heroImage: '/images/marble-floor-polishing-phuket.webp'
 heroImageAlt: 'Marble floor polishing in Phuket with a professional buffing machine in an office'
 heroVideo: '/videos/floor-scrubbing-machine-phuket.mp4'
@@ -47,7 +48,7 @@ faq:
     a: 'Hairline scratches, dullness from use and most water marks can be removed by stripping and grit-graded polishing. Deep cracks or badly worn stone will be assessed honestly on-site to tell you how far it can recover.'
   - q: 'Do you polish pool villas and hotels, and can you work outside business hours?'
     a: 'Yes — pool villas, hotels, resorts and office buildings are our main clients in Phuket. The team can schedule around vacant hours or after business hours to avoid disturbing guests and users.'
-related: ['deep-cleaning-phuket', 'maid-hourly-phuket']
+related: ['stone-grinding-phuket', 'deep-cleaning-phuket', 'maid-hourly-phuket']
 areaLinks:
   - { label: 'Floor polishing in Cherng Talay', href: '/en/locations/cherngtalay/' }
   - { label: 'Floor polishing in Bang Tao', href: '/en/locations/bangtao/' }

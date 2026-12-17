@@ -3,8 +3,10 @@ title: 'ซักผ้าม่าน ภูเก็ต ซักถึงท�
 metaTitle: 'ซักผ้าม่านภูเก็ต ไม่ต้องถอดม่าน ซักถึงบ้าน | Phuket Maid Service'
 metaDescription: 'ซักผ้าม่านภูเก็ตถึงบ้านโดยไม่ต้องถอดม่าน ไม่เสี่ยงผ้าหดรางพัง กำจัดฝุ่นและจุดเชื้อราจากแอร์กับความชื้น ดูแลทั้งม่านโปร่งม่านทึบ ฟรีประเมิน โทร 061-965-6292'
 keywords: 'ซักผ้าม่านภูเก็ต, ซักม่านภูเก็ต, ทำความสะอาดผ้าม่านภูเก็ต, ซักผ้าม่านไม่ต้องถอดภูเก็ต, กำจัดเชื้อราผ้าม่านภูเก็ต, curtain cleaning phuket'
-heroImage: '/images/living-room-deep-cleaning-phuket.webp'
-heroImageAlt: 'ทีมงานทำความสะอาดห้องนั่งเล่นพร้อมผ้าม่านในบ้านภูเก็ต'
+heroImage: '/images/tall-curtain-cleaning-pool-villa-phuket.webp'
+heroImageAlt: 'แม่บ้านขึ้นบันไดซักผ้าม่านบานสูงถึงที่โดยไม่ต้องถอดในพูลวิลล่าภูเก็ต'
+heroVideo: '/videos/tall-curtain-steam-cleaning-phuket.mp4'
+heroPoster: '/videos/tall-curtain-steam-cleaning-phuket-poster.webp'
 priceHighlight: 'เริ่มต้น 1,200 บาท'
 priceUnit: '/ งาน'
 priceNote: 'ผ้าม่านผืนละ 450 บาท ขั้นต่ำ 3 ผืน — ถ่ายรูปม่านส่งทาง LINE รู้ราคาก่อนจอง'
@@ -30,9 +32,16 @@ washSteps:
   - { title: 'ไอน้ำฆ่าเชื้อ', desc: 'อัดไอน้ำร้อน (Steam) ฆ่าเชื้อโรค แบคทีเรีย และจุดเชื้อราถึงชั้นใน' }
   - { title: 'เป่าแห้งหมาด', desc: 'เป่าลมร้อนให้ผ้าแห้งหมาด พร้อมใช้งานต่อได้เร็ว' }
 gallery:
-  - { src: '/images/living-room-deep-cleaning-phuket.webp', alt: 'ห้องนั่งเล่นบ้านภูเก็ตที่ทีมงานดูแลความสะอาดรวมถึงผ้าม่าน', caption: 'ดูแลม่านพร้อมงานทำความสะอาดห้องได้ในคิวเดียว' }
+  - { src: '/images/tall-curtain-cleaning-pool-villa-phuket.webp', alt: 'แม่บ้านขึ้นบันไดซักผ้าม่านบานสูงในพูลวิลล่าภูเก็ต', caption: 'ม่านบานสูงในพูลวิลล่า ซักถึงที่' }
+  - { src: '/images/curtain-ladder-cleaning-phuket.webp', alt: 'ทีมงานขึ้นบันไดซักผ้าม่านจากรางด้านบนโดยไม่ต้องถอดที่ภูเก็ต', caption: 'ซักจากรางด้านบน ไม่ต้องถอดม่าน' }
+  - { src: '/images/curtain-extraction-cleaning-phuket.webp', alt: 'ซักผ้าม่านทึบด้วยหัวดูดสกัดคราบขณะแขวนอยู่ที่ภูเก็ต', caption: 'ม่านทึบซักขณะแขวนอยู่' }
+  - { src: '/images/sheer-curtain-cleaning-phuket.webp', alt: 'ซักผ้าม่านโปร่งด้วยเครื่องดูดสกัดคราบในบ้านภูเก็ต', caption: 'ม่านโปร่งก็ซักถึงที่ได้' }
+  - { src: '/images/dirty-water-after-upholstery-cleaning-phuket.webp', alt: 'น้ำทิ้งสีขุ่นในถังเครื่องดูดสกัดคราบหลังซักผ้าที่ภูเก็ต', caption: 'น้ำทิ้งหลังซัก เห็นสิ่งสกปรกที่ดูดออกมาจริง' }
   - { src: '/images/karcher-professional-equipment-phuket.webp', alt: 'เครื่องมือมืออาชีพที่ใช้ซักผ้าม่านถึงบ้านในภูเก็ต', caption: 'เครื่องมือเฉพาะงานผ้า ปรับระดับตามชนิดม่าน' }
-  - { src: '/images/condo-deep-cleaning-phuket.webp', alt: 'แม่บ้านเช็ดฝุ่นจุดสูงระดับรางผ้าม่านในคอนโดภูเก็ต', caption: 'เก็บฝุ่นถึงกล่องม่านและรางด้านบน' }
+clips:
+  - { src: '/videos/curtain-extraction-machine-phuket.mp4', poster: '/videos/curtain-extraction-machine-phuket-poster.webp', caption: 'ดูดสกัดคราบม่านทึบ' }
+  - { src: '/videos/sheer-curtain-extraction-phuket.mp4', poster: '/videos/sheer-curtain-extraction-phuket-poster.webp', caption: 'ซักม่านโปร่งขณะแขวน' }
+  - { src: '/videos/curtain-steam-wand-phuket.mp4', poster: '/videos/curtain-steam-wand-phuket-poster.webp', caption: 'ไอน้ำฆ่าเชื้อผ้าม่าน' }
 faq:
   - q: 'ซักโดยไม่ถอดม่าน สะอาดเท่าส่งร้านไหม?'
     a: 'จัดการฝุ่นสะสม กลิ่น เชื้อโรค และจุดเชื้อราบนผืนม่านได้โดยไม่ต้องเสี่ยงกับปัญหาที่มากับการส่งร้าน คือผ้าหดจนชายม่านลอย สีซีดจากการซักรวม และรางเสียหายตอนถอดใส่ ม่านที่เปื้อนหนักมากบางผืนทีมงานจะประเมินจากรูปและแจ้งตามจริงว่าผลจะได้ระดับไหน'

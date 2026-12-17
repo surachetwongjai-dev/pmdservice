@@ -36,6 +36,12 @@ gallery:
   - { src: '/images/mattress-drying-airbnb-phuket.webp', alt: 'เครื่องเป่าลมเร่งแห้งที่นอนหลังซักกำจัดไรฝุ่นภูเก็ต', caption: 'เป่าแห้งต่อทันทีหลังซัก คืนนั้นนอนได้เลย' }
   - { src: '/images/karcher-professional-equipment-phuket.webp', alt: 'เครื่องมือซักที่นอนมาตรฐานมืออาชีพที่ทีมภูเก็ตใช้งานจริง', caption: 'เครื่องมือเฉพาะงาน ไม่ใช่แค่เครื่องดูดฝุ่น' }
   - { src: '/images/sofa-steam-cleaning-phuket.webp', alt: 'ซักโซฟาต่อจากงานที่นอนในบ้านหลังเดียวกันที่ภูเก็ต', caption: 'เหมาซักโซฟาต่อในคิวเดียว ประหยัดกว่า' }
+  - { src: '/images/mattress-dust-mite-vacuum-phuket.webp', alt: 'ทีมงานดูดไรฝุ่นบนที่นอนก่อนซักในห้องนอนภูเก็ต', caption: 'ดูดไรฝุ่นทั่วที่นอนก่อนเริ่มซัก' }
+  - { src: '/images/mattress-extraction-cleaning-phuket.webp', alt: 'ซักที่นอนด้วยหัวดูดสกัดคราบถึงบ้านที่ภูเก็ต', caption: 'ซักและดูดสกัดคราบทีละแนว' }
+  - { src: '/images/dirty-water-after-upholstery-cleaning-phuket.webp', alt: 'น้ำทิ้งสีขุ่นในถังเครื่องดูดสกัดคราบหลังซักผ้าที่ภูเก็ต', caption: 'น้ำทิ้งหลังซัก เห็นสิ่งสกปรกที่ดูดออกมาจริง' }
+clips:
+  - { src: '/videos/mattress-vacuum-dust-mite-phuket.mp4', poster: '/videos/mattress-vacuum-dust-mite-phuket-poster.webp', caption: 'ดูดไรฝุ่นที่นอน' }
+  - { src: '/videos/sofa-steam-sanitize-phuket.mp4', poster: '/videos/sofa-steam-sanitize-phuket-poster.webp', caption: 'อัดไอน้ำฆ่าเชื้อโซฟา' }
 faq:
   - q: 'ตากแดดหรือดูดฝุ่นที่นอนเองแล้ว ยังต้องซักอีกไหม?'
     a: 'การตากแดดและดูดฝุ่นช่วยได้เพียงผิวหน้า แต่ไรฝุ่นอาศัยอยู่ลึกในชั้นเบาะและตัวการก่อภูมิแพ้จริงคือมูลไรที่สะสมอยู่ด้านใน ซึ่งต้องอาศัยการซักแบบดูดสกัดถึงจะดึงออกมาได้ ถ้าคนในบ้านตื่นมาจามหรือคัดจมูกทุกเช้า นั่นคือสัญญาณว่าถึงเวลาแล้ว'
